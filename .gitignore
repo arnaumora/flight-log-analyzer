@@ -1,0 +1,15 @@
+# Secretos: nunca al repo
+.env
+*.key
+
+# Datos publicos de vuelo: se enlazan, no se redistribuyen
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Windows
+Thumbs.db
