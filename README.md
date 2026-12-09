@@ -1,11 +1,11 @@
 # flight-log-analyzer
 
-Analizador de logs de vuelo de UAV con IA. Proyecto de aprendizaje.
+AI-assisted UAV flight log analyzer. A learning project.
 
-Idea: detectar fallos en logs de vuelo con reglas deterministas, y que un LLM redacte un informe post-vuelo en JSON validado, con evidencias citadas con marca de tiempo. Se mide contra las etiquetas reales de fallo del dataset ALFA.
+Idea: detect faults in flight logs with deterministic rules, and have an LLM write a post-flight report as validated JSON, with timestamped evidence. Results are measured against the real fault labels of the ALFA dataset.
 
-Regla central: el modelo propone, el codigo decide.
+Core rule: the model proposes, the code decides.
 
-Estado: semana 1 de 8, en construccion.
+Status: week 1 of 8, work in progress.
 
-Datos: ALFA (https://www.cs.cmu.edu/~mmousaei/projects/alfa.html). No se incluyen en este repo.
+Data: ALFA (https://www.cs.cmu.edu/~mmousaei/projects/alfa.html). Not included in this repo.
